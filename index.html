@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FinBuddy — Privacy Policy</title>
+<meta name="description" content="Privacy policy for the FinBuddy personal finance app for Android.">
+<style>
+  :root { --bg:#ffffff; --fg:#1f2328; --muted:#59636e; --accent:#0b7a5a; --rule:#d8dee4; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#0f1417; --fg:#e6edf3; --muted:#9aa7b2; --accent:#3fd0a0; --rule:#2d363d; }
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg);
+         font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:40px 16px 64px; }
+  h1 { font-size:1.9rem; line-height:1.25; margin:0 0 8px; }
+  h2 { font-size:1.2rem; margin:36px 0 8px; padding-top:20px; border-top:1px solid var(--rule); }
+  p, li { overflow-wrap:anywhere; }
+  ul { padding-left:1.3em; }
+  li { margin:6px 0; }
+  a { color:var(--accent); }
+  main > p:first-of-type { color:var(--muted); margin-top:0; }
+</style>
+</head>
+<body>
+<main>
+<h1>FinBuddy — Privacy Policy</h1>
+<p><em>Effective date: 24 November 2026</em></p>
+<p>FinBuddy ("the app") is a personal finance app that works entirely on your phone. This policy explains what information the app handles and what happens to it.</p>
+<p><strong>Developer contact:</strong> FinBuddy — <a href="mailto:moneymadupu@gmail.com">moneymadupu@gmail.com</a></p>
+<h2>Summary</h2>
+<ul>
+  <li>FinBuddy has <strong>no servers and no accounts</strong>. The released app has no internet permission, so it cannot send your information anywhere.</li>
+  <li>Everything you enter stays <strong>on your phone</strong>, in an <strong>encrypted database</strong>.</li>
+  <li>FinBuddy contains <strong>no advertising, analytics, tracking or crash-reporting</strong> code.</li>
+  <li>We (the developer) <strong>never receive</strong> any of your information.</li>
+</ul>
+<h2>Information the app stores on your phone</h2>
+<p>Only what you enter or choose to let the app read:</p>
+<ul>
+  <li><strong>Profile:</strong> display name, income, fixed expenses, EMIs, savings plans, preferences.</li>
+  <li><strong>Financial records:</strong> income and expense transactions, budgets, loans and EMI payments, goals, assets and liabilities, emergency fund, saved calculations.</li>
+  <li><strong>Detected payments (optional):</strong> if you turn on <em>Automatic detection</em> (Android only) and grant notification access, FinBuddy reads notifications from supported payment apps and bank SMS apps (Google Pay, PhonePe, Paytm, BHIM, Google Messages, Samsung Messages). From a completed payment it keeps only the <strong>amount, direction (paid/received), merchant or person, payment reference, account ending digits and date</strong>. The text of a matching payment notification is held encrypted on the phone only until the app next opens and processes it, then deleted; it is never saved in your records. SMS are recorded automatically only when they come from a registered bank sender ID; others are shown to you for review first. Other notifications — chats, OTPs, offers, other apps — are ignored and not stored. You can turn notification access off at any time in Android settings.</li>
+  <li><strong>Security:</strong> your PIN is never stored; only a salted, one-way hash of it is kept in the phone's secure storage. Biometric unlock uses Android's system prompt; FinBuddy never receives your fingerprint or face data.</li>
+</ul>
+<h2>How the information is used</h2>
+<p>Solely to provide the app's features on your phone: budgets, daily allowance, reports, insights, reminders, calculators and recording detected payments. All calculations run on the phone.</p>
+<h2>Sharing</h2>
+<p>FinBuddy does <strong>not share, sell or transfer</strong> your information to anyone. The only time information leaves the app is when <strong>you</strong> choose to:</p>
+<ul>
+  <li><strong>Export a report</strong> (PDF/CSV) through Android's share sheet, or</li>
+  <li><strong>Create a backup</strong>, which is an encrypted file protected by a passphrase you choose, saved where you pick. You can restore it later in the app with the same passphrase; FinBuddy never sees or stores the passphrase.</li>
+</ul>
+<p>Where those files go after that is under your control.</p>
+<h2>Notifications</h2>
+<p>Reminders and summaries are scheduled locally on the phone. By default notification previews do not show amounts.</p>
+<h2>Permissions</h2>
+<p>FinBuddy asks only for what its on-phone features need. The released app does <strong>not</strong> have the internet permission.</p>
+<ul>
+  <li><strong>Notification access</strong> (special access you grant in Android settings): optional <em>Automatic detection</em> of payments, as described above. Off unless you turn it on.</li>
+  <li><strong>Notifications:</strong> reminders and summaries you choose to receive.</li>
+  <li><strong>Alarms and reminders, run at startup:</strong> deliver reminders on time and re-schedule them after the phone restarts.</li>
+  <li><strong>Keep awake (wake lock):</strong> lets a scheduled reminder finish being delivered.</li>
+  <li><strong>Biometrics / fingerprint:</strong> optional biometric unlock through Android's system prompt.</li>
+  <li><strong>Vibration:</strong> haptic feedback on taps.</li>
+  <li><strong>Screen capture detection:</strong> declared by the screenshot-protection component; FinBuddy does not watch for, record or report screenshots.</li>
+</ul>
+<p>FinBuddy does not request SMS, contacts, location, camera, microphone, storage-wide file access or accessibility permissions.</p>
+<h2>Data retention and deletion</h2>
+<p>Your information stays on your phone until you delete it. You can:</p>
+<ul>
+  <li>delete individual records in the app;</li>
+  <li>delete everything with <strong>Profile → Privacy → Delete all data</strong>, which erases the database and its encryption key;</li>
+  <li>uninstall the app, which removes its data from the phone (backup files you saved elsewhere are not affected).</li>
+</ul>
+<p>Because we never receive your data, we cannot access, recover or delete it for you.</p>
+<h2>Security</h2>
+<p>The database is encrypted (SQLCipher, AES-256) with a key kept in Android's secure storage. The app can lock with a PIN and biometrics. PIN, backup-passphrase, transaction-detail and detected-payment screens always block screenshots and screen recording. On Android 13 and newer, it keeps its content out of the recent-apps screen (on older versions, turn on <strong>Block screenshots</strong> in Security settings for the same effect). Backups are encrypted with AES-256-GCM using a key derived from your passphrase.</p>
+<h2>Children</h2>
+<p>FinBuddy is not directed at children under 13 and does not knowingly collect information from them.</p>
+<h2>Financial information disclaimer</h2>
+<p>FinBuddy provides calculations and general education based on what you enter. It is not a bank, lender or financial adviser, does not move money or invest for you, and does not offer loans.</p>
+<h2>Changes</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+</main>
+</body>
+</html>
