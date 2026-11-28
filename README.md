@@ -1,3 +1,3 @@
-# FinBuddy privacy policy
+# FinBharosa privacy policy
 
-Public privacy policy page for the FinBuddy Android app, served with GitHub Pages.
+Public privacy policy page for the FinBharosa Android app, served with GitHub Pages.
